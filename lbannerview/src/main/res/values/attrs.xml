@@ -35,6 +35,8 @@
             <!--底部在图片下方-->
             <enum name="belowPic" value="1"/>
         </attr>
+        <!--中间图片是否放大效果-->
+        <attr name="isScale" format="boolean"/>
         <!--两张图片之间的间距-->
         <attr name="pictureSpacing" format="float"/>
     </declare-styleable>
